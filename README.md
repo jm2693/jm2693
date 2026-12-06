@@ -1,7 +1,6 @@
 # 💫 About Me:
-🔭 I'm currently working on the myRutgers Mobile App using Flutter<br>
-🌱 I’m currently creating projects with Machine Learning. I also seek to experiment with VR/AR development <br>
-I was a SWE Intern at GitHub!
+I’m currently experimenting with some emulation development <br>
+I was a SWE Intern at GitHub! <br>
 I am a current SWE at Google!
 
 ## 🌐 Socials:
